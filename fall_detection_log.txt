@@ -1,0 +1,196 @@
+[2026-12-25 11:44:25] Starting Fall Detection System...
+[2026-12-25 11:44:32] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:33] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:34] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:35] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:36] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:37] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:38] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:39] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:40] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:41] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:42] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] Error during model prediction: 'charmap' codec can't encode character '\U0001f6a8' in position 22: character maps to <undefined>
+[2026-12-25 11:44:43] End of video file.
+[2026-12-25 11:44:43] Fall Detection System Stopped.
+[2026-12-25 11:45:33] Starting Fall Detection System...
+[2026-12-25 11:45:50] 🚨 FALL DETECTED! Confidence: 90.52%
+[2026-12-25 11:45:52] Error sending Telegram message: 404 Client Error: Not Found for url: https://api.telegram.org/botNone/sendMessage
+[2026-12-25 11:46:00] 🚨 FALL DETECTED! Confidence: 99.11%
+[2026-12-25 11:46:02] Error sending Telegram message: 404 Client Error: Not Found for url: https://api.telegram.org/botNone/sendMessage
+[2026-12-25 11:46:10] 🚨 FALL DETECTED! Confidence: 97.73%
+[2026-12-25 11:46:11] Error sending Telegram message: 404 Client Error: Not Found for url: https://api.telegram.org/botNone/sendMessage
+[2026-12-25 11:46:11] End of video file.
+[2026-12-25 11:46:11] Fall Detection System Stopped.
+[2026-12-25 11:47:15] Starting Fall Detection System...
+[2026-12-25 11:47:21] 🚨 FALL DETECTED! Confidence: 90.52%
+[2026-12-25 11:47:32] 🚨 FALL DETECTED! Confidence: 93.81%
+[2026-12-25 11:47:33] End of video file.
+[2026-12-25 11:47:33] Fall Detection System Stopped.
+[2026-12-25 11:49:48] Starting Fall Detection System...
+[2026-12-25 11:50:21] 🚨 FALL DETECTED! Confidence: 91.04%
+[2026-12-25 11:50:31] 🚨 FALL DETECTED! Confidence: 90.23%
+[2026-12-25 11:50:41] 🚨 FALL DETECTED! Confidence: 90.43%
+[2026-12-25 11:50:51] 🚨 FALL DETECTED! Confidence: 91.15%
+[2026-12-25 11:54:42] 🚨 FALL DETECTED! Confidence: 91.34%
+[2026-12-25 11:54:55] 🚨 FALL DETECTED! Confidence: 90.01%
+[2026-12-25 11:59:18] 🚨 FALL DETECTED! Confidence: 91.12%
+[2026-12-25 11:59:29] 🚨 FALL DETECTED! Confidence: 90.67%
